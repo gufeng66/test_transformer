@@ -1,0 +1,46 @@
+{
+  "builder_name": "csv",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "csv",
+  "dataset_size": 12548656,
+  "description": "",
+  "download_checksums": {
+    "E:/dai_ma/py_AI_xiiangmu/NLP/transformer/test/online_shopping_10_cats.csv": {
+      "num_bytes": 11299692,
+      "checksum": null
+    }
+  },
+  "download_size": 11299692,
+  "features": {
+    "cat": {
+      "dtype": "large_string",
+      "_type": "Value"
+    },
+    "label": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "review": {
+      "dtype": "large_string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 23848348,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 12548656,
+      "num_examples": 62774,
+      "dataset_name": "csv"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}
